@@ -134,7 +134,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <p class="lead">공주교육대학교 초등교육과(수학 심화) 재학<br>생성형 AI로 직접 만든 사이트, 영상, 업무 도구를 모았습니다.</p>
     <p class="print-only" style="margin-top:6px;font-size:12px">온라인 버전(영상 재생·도구 실행): <a href="https://ebbf0217.github.io/">https://ebbf0217.github.io</a></p>
     <div class="facts">
-      <div class="fact"><b>25곳</b><span>SHOPIQ가 6시간마다 수집하는 공식몰</span></div>
+      <div class="fact"><b>25곳</b><span>SHOPIQ가 3시간마다 수집하는 공식몰</span></div>
       <div class="fact"><b>우수상</b><span>교육부·KERIS 숏폼 공모전</span></div>
       <div class="fact"><b>10분 30초</b><span>AI로 만든 다큐멘터리</span></div>
       <div class="fact"><b>750여 개</b><span>직접 만든 문법 문제</span></div>
@@ -147,23 +147,22 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div class="exhibit">01 · 개인 프로젝트</div>
     <h2>SHOPIQ: 해외 패션 브랜드 정보 모음 사이트</h2>
-    <p class="sub">2026.06 · 생성형 AI로 기획·제작 · HTML/JS</p>
+    <p class="sub">2026.06부터 운영 중 · Claude Code로 기획·제작 · Python, GitHub Actions, Claude API, HTML/JS</p>
     <div class="grid">
       <figure class="media" style="margin:0">
         <img src="assets/img/shopiq-sale.jpg?v=2" alt="세일 화면: 공식몰 25곳의 20% 이상 할인 상품 수와 최대 할인율" loading="lazy">
         <div class="shots">
-          <img src="assets/img/shopiq-news.jpg?v=2" alt="뉴스 화면: 패션·리테일 매체 기사 제목과 브랜드 태그" loading="lazy">
-          <img src="assets/img/shopiq-calc.jpg?v=2" alt="총비용 계산기: 환율, 관세, 배송 경로별 원화 총액 비교" loading="lazy">
+          <img src="assets/img/shopiq-weekly.jpg" alt="주간 리포트: Claude가 한 주 기사 중 중요한 소식을 골라 요약한 화면" loading="lazy">
+          <img src="assets/img/shopiq-duty.jpg" alt="브랜드별 관세 계산: 장바구니 그대로 배송비를 낼 때와 무료배송 기준까지 채울 때의 원화 총액 비교" loading="lazy">
         </div>
-        <figcaption>세일 자동 수집(2026.11.24 기준) · 뉴스 · 구매 경로별 총비용(원화) 비교</figcaption>
+        <figcaption>세일 자동 수집(2026.11.24 기준) · 주간 리포트 · 브랜드별 관세 계산(2026.12.1 추가)</figcaption>
       </figure>
       <ul class="sco">
         <li><span class="k">만든 이유</span><p>자주 가는 해외 쇼핑몰의 세일, 신상 발매, 콜라보 소식을 사이트마다 따로 확인하는 게 번거로워서 한곳에 모았습니다.</p></li>
-        <li><span class="k">정리 방식</span><p>발매 일정, 세일, 리셀 가격, 뉴스, 트렌드로 메뉴를 나눴습니다. 한국 배송 여부와 내 사이즈로 거를 수 있습니다.</p></li>
-        <li><span class="k">세일 자동 수집</span><p>공식몰 25곳의 상품 데이터를 6시간마다 읽어, 정가보다 20% 이상 싸진 상품을 골라냅니다. 브라우저에서는 쇼핑몰 데이터를 바로 못 받아서, GitHub Actions가 서버 쪽에서 모아 파일로 저장하게 만들었습니다.</p></li>
-        <li><span class="k">신상품·가격 인하</span><p>같은 데이터로 최근 14일 안에 나온 신상품을 모으고, 지난 수집 때보다 5% 이상 싸진 상품을 잡아냅니다.</p></li>
-        <li><span class="k">뉴스</span><p>WWD, BoF, Vogue 등 패션·리테일 매체 10곳의 기사 제목을 같이 모으고, 내가 보는 브랜드가 언급된 기사를 따로 표시합니다.</p></li>
-        <li><span class="k">총비용 계산기</span><p>같은 상품을 공식몰, 편집숍, 배송대행 중 어디서 사느냐에 따라 관세·부가세·배송비를 더한 원화 금액을 비교합니다.</p></li>
+        <li><span class="k">자동 수집</span><p>공식몰 25곳의 상품 2만 4천여 개 가격과 패션·리테일 매체 10곳의 기사를 3시간마다 읽습니다. 브라우저에서는 쇼핑몰 데이터를 바로 못 받아서, GitHub Actions가 서버 쪽에서 모아 파일로 저장하게 만들었습니다.</p></li>
+        <li><span class="k">분류 기준</span><p>정가보다 20% 이상 싼 상품은 세일, 지난 수집 때보다 5% 이상 내려간 상품은 가격 인하로 따로 모읍니다. 신상품은 각 브랜드의 New Arrivals를 그대로 가져옵니다.</p></li>
+        <li><span class="k">관세 계산</span><p>무료배송 기준을 채우려고 더 샀다가 면세 한도(미국 200달러, 그 외 150달러)를 넘어 관세가 더 나오는 일이 잦아서 만들었습니다. 25개 브랜드의 한국 직배송 조건(무료배송 기준, 배송비, 관세 선결제 여부, 출고 국가)을 공식 안내에서 조사하고, 안내가 없는 배송비는 서울 주소 결제 견적으로 따로 표시했습니다. 4개 브랜드가 무료배송 기준이 면세 한도보다 높았습니다.</p></li>
+        <li><span class="k">주간 리포트</span><p>매주 월요일 Claude API가 한 주 동안 모인 기사 500여 건에서 중요한 소식을 골라 요약합니다. AI가 없는 기사를 만들어 내지 않도록 받은 기사 목록의 링크만 쓰게 하고 코드로 한 번 더 확인합니다. 가격 인하나 세일 숫자는 AI를 거치지 않고 데이터에서 바로 넣습니다.</p></li>
         <li><span class="k">고친 점</span><p>확인되지 않은 셀럽 착용 정보가 들어가 있던 페이지를 지우고, 출처가 분명한 뉴스 페이지로 바꿨습니다. 데이터가 갱신된 실제 시각만 표시하도록 고쳤습니다.</p></li>
       </ul>
     </div>
