@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio · 최주영</title>
-<meta name="description" content="최주영 포트폴리오: SHOPIQ, 숏폼 공모전 우수상, AI 다큐멘터리, 웹 도구">
+<meta name="description" content="최주영 포트폴리오: SHOPIQ, 내 사전, 숏폼 공모전 우수상, AI 다큐멘터리, 수업용 게임과 웹 도구">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -58,7 +58,7 @@ section.work{padding:72px 0;border-bottom:1px solid var(--line)}
 .btn:hover{text-decoration:none;opacity:.85}
 
 .vertical{max-width:340px;margin:0 auto}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .card{border:1px solid var(--line);border-top:3px solid var(--ink);padding:20px;border-radius:2px;display:flex;flex-direction:column}
 .card h3{font-size:17px;color:var(--ink);margin:0 0 6px}
 .card p{font-size:14.5px;color:var(--text);margin:0 0 14px;flex:1}
@@ -105,7 +105,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .btn{border:none;padding:0;font-size:11.5px;color:var(--accent)}
   .btn.primary{background:none;color:var(--accent)}
   .links .btn::after,.card .btn::after{content:" — " attr(href)}
-  .cards{grid-template-columns:repeat(3,1fr);gap:12px}
+  .cards{grid-template-columns:repeat(2,1fr);gap:12px}
   .card{padding:14px;break-inside:avoid}
   .card p{font-size:12px}
   footer{padding:20px 0 0}
@@ -119,6 +119,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="brand">최주영 · Portfolio</div>
     <nav>
       <a href="#shopiq">SHOPIQ</a>
+      <a href="#vocab">내 사전</a>
       <a href="#shorts" class="hide-sm">숏폼</a>
       <a href="#documentary" class="hide-sm">AI 다큐</a>
       <a href="#tools">도구</a>
@@ -131,13 +132,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div class="eyebrow">Portfolio</div>
     <h1>최주영</h1>
-    <p class="lead">공주교육대학교 초등교육과(수학 심화) 재학<br>생성형 AI로 직접 만든 사이트, 영상, 업무 도구를 모았습니다.</p>
+    <p class="lead">공주교육대학교 초등교육과(수학 심화) 재학<br>생성형 AI로 직접 만든 사이트, 학습 도구, 수업용 게임, 영상을 모았습니다.</p>
     <p class="print-only" style="margin-top:6px;font-size:12px">온라인 버전(영상 재생·도구 실행): <a href="https://ebbf0217.github.io/">https://ebbf0217.github.io</a></p>
     <div class="facts">
-      <div class="fact"><b>25곳</b><span>SHOPIQ가 3시간마다 수집하는 공식몰</span></div>
+      <div class="fact"><b>38곳</b><span>SHOPIQ가 3시간마다 수집하는 공식몰</span></div>
       <div class="fact"><b>우수상</b><span>교육부·KERIS 숏폼 공모전</span></div>
       <div class="fact"><b>10분 30초</b><span>AI로 만든 다큐멘터리</span></div>
-      <div class="fact"><b>750여 개</b><span>직접 만든 문법 문제</span></div>
+      <div class="fact"><b>3개 플랫폼</b><span>내 사전: Android 앱 · Chrome 확장 · 웹</span></div>
     </div>
   </div>
 </section>
@@ -174,10 +175,34 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<!-- 02 Shorts -->
+<!-- 02 Vocab -->
+<section class="work" id="vocab">
+  <div class="wrap">
+    <div class="exhibit">02 · 개인 프로젝트</div>
+    <h2>내 사전: 영어 기사 속 단어를 그 자리에서 찾는 학습 도구</h2>
+    <p class="sub">2026.12 · Claude Code로 기획·제작 · React, TypeScript, Kotlin(Android), Chrome 확장, Supabase, Claude API</p>
+    <div class="grid">
+      <ul class="sco">
+        <li><span class="k">만든 이유</span><p>영어 기사를 읽다가 모르는 단어가 나올 때마다 사전 앱으로 옮겨 가면 읽던 흐름이 끊겨서, 읽던 화면 위에서 바로 뜻을 보고 저장하도록 만들었습니다.</p></li>
+        <li><span class="k">쓰는 방법</span><p>폰에서는 단어를 길게 눌러 선택한 뒤 메뉴의 "내 사전"을, PC에서는 단어를 더블클릭하면 그 자리에 뜻이 뜹니다. 문장째 선택하면 단어를 눌러 "이 문장에서의 뜻"을 보고, 여러 단어를 묶어 rule out 같은 표현으로도 찾습니다.</p></li>
+        <li><span class="k">구조</span><p>화면은 React로 한 벌만 만들고 웹사이트, Chrome 확장, Android 앱이 같은 화면을 띄웁니다. Android 앱은 선택한 글자를 받아 화면 아래쪽 창에 띄우는 일만 합니다.</p></li>
+      </ul>
+      <ul class="sco">
+        <li><span class="k">AI를 쓴 곳</span><p>한국어 뜻 1~3개와 문맥 속 뜻은 Claude Haiku가 만들고, 발음과 영어 뜻은 무료 영어사전 데이터에서 가져옵니다. mitigated처럼 변형된 형태는 기본형으로 바꿔 저장합니다.</p></li>
+        <li><span class="k">비용</span><p>한 번 찾은 단어와 문장 조합은 저장해 두고 다시 쓰기 때문에, 같은 단어를 다시 찾을 때는 AI 요금이 들지 않습니다.</p></li>
+        <li><span class="k">복습</span><p>저장한 단어는 웹 단어장에서 플래시카드로 공부합니다. 라이트너 상자 5개로 1·2·4·8·16일마다 다시 나오고, 틀리면 첫 상자로 돌아갑니다. 팝업에서는 복습을 재촉하지 않고, 공부는 단어장을 열 때만 합니다.</p></li>
+      </ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://vocab-popup.vercel.app" target="_blank" rel="noopener">웹 단어장 (로그인 필요)</a>
+    </div>
+  </div>
+</section>
+
+<!-- 03 Shorts -->
 <section class="work" id="shorts">
   <div class="wrap">
-    <div class="exhibit">02 · 수상</div>
+    <div class="exhibit">03 · 수상</div>
     <h2>「똑똑! 수학탐험대」 숏폼 공모전 우수상</h2>
     <p class="sub">2026 · 교육부·KERIS 주최 · 예비교원 부문 · 개인 출품 · 77초</p>
     <div class="grid rev">
@@ -195,10 +220,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<!-- 03 Documentary -->
+<!-- 04 Documentary -->
 <section class="work" id="documentary">
   <div class="wrap">
-    <div class="exhibit">03 · 수업 과제</div>
+    <div class="exhibit">04 · 수업 과제</div>
     <h2>AI 다큐멘터리 〈확률론의 시초와 통계학〉</h2>
     <p class="sub">2026.11 · 수학의 역사 수업 발표 때 상영 · 10분 30초</p>
     <figure class="media" style="margin:0">
@@ -218,13 +243,25 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<!-- 04 Tools -->
+<!-- 05 Tools -->
 <section class="work" id="tools">
   <div class="wrap">
-    <div class="exhibit">04 · 직접 만든 도구</div>
-    <h2>웹 도구</h2>
-    <p class="sub">필요해서 만들어 실제로 쓰고 있는 도구들입니다. 눌러서 바로 써 볼 수 있습니다.</p>
+    <div class="exhibit">05 · 직접 만든 도구</div>
+    <h2>수업용 게임과 웹 도구</h2>
+    <p class="sub">수업과 공부에 필요해서 만든 것들입니다. 눌러서 바로 써 볼 수 있습니다.</p>
     <div class="cards">
+      <div class="card">
+        <div class="meta">수업용 게임 · 단독 개발</div>
+        <h3>퍼스널 쇼퍼 대행사</h3>
+        <p>사회 4-1 '합리적 선택' 차시용입니다. 손님이 중요하게 여기는 기준을 고르고, 제한 시간 안에 마트를 돌며 예산 안에서 물건을 삽니다. 그림은 그록, 배경음악은 Suno로 만들고 Supabase로 반 랭킹을 붙였습니다.</p>
+        <a class="btn" href="https://ebbf0217.github.io/tools/shopper/">열어 보기</a>
+      </div>
+      <div class="card">
+        <div class="meta">수업용 게임 · 단독 개발</div>
+        <h3>스마트팜 운영 게임</h3>
+        <p>실과 모의수업용으로, 스마트팜을 견학한 뒤 만들었습니다. 60초 동안 온도·습도·CO₂·물·빛을 맞춰 딸기를 키웁니다.</p>
+        <a class="btn" href="https://gongjuedu.vercel.app" target="_blank" rel="noopener">열어 보기</a>
+      </div>
       <div class="card">
         <div class="meta">OCR</div>
         <h3>문서 이미지 글자 편집기</h3>
@@ -236,12 +273,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <h3>토익 문법 체육관</h3>
         <p>유형별 문법 문제 750여 개를 모아 만든 연습장입니다. 틀린 문제만 다시 풀 수 있습니다.</p>
         <a class="btn" href="https://ebbf0217.github.io/tools/toeic-gym/">열어 보기</a>
-      </div>
-      <div class="card">
-        <div class="meta">수업용 게임 · 단독 개발</div>
-        <h3>스마트팜 운영 게임</h3>
-        <p>실과 모의수업용으로, 스마트팜을 견학한 뒤 만들었습니다. 60초 동안 온도·습도·CO₂·물·빛을 맞춰 딸기를 키웁니다.</p>
-        <a class="btn" href="https://gongjuedu.vercel.app" target="_blank" rel="noopener">열어 보기</a>
       </div>
     </div>
   </div>
